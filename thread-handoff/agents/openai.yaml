@@ -1,0 +1,6 @@
+interface:
+  display_name: "Thread Handoff"
+  short_description: "Export Codex context for a new thread"
+  default_prompt: "Use $thread-handoff for this project."
+policy:
+  allow_implicit_invocation: true
