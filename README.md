@@ -2,7 +2,17 @@
 
 `thread-handoff` is a local Codex skill that creates `HANDOFF_DOCUMENTS/` so a new Codex thread can continue a project with the important context from a prior thread.
 
-Install by copying `thread-handoff/` into your Codex skills directory, then invoke:
+## Install
+
+In Codex, install the skill from this GitHub repo:
+
+```text
+https://github.com/iluyobrainy/thread-handoff
+```
+
+You can also install it manually by copying `thread-handoff/` into your Codex skills directory.
+
+After installing, invoke:
 
 ```text
 Use thread-handoff for this project.
